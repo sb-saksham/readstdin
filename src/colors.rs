@@ -1,14 +1,14 @@
 //! Colorized output utilities for the terminal using ANSI escape codes.
 //! # Examples:
 //! ```
-//! use cli_utils::colors::*;
+//! use readstdin::colors::*;
 //! println!("{}{}{}", red("Red"), green("Green"), blue("Blue"));
 //! ```
 
 /// Returns a string with the ANSI escape code for red.
 /// # Examples:
 /// ```
-/// use cli_utils::colors::*;
+/// use readstdin::colors::*;
 /// println!("{}", red("Red"));
 /// ```
 pub fn red(s: &str) -> String {

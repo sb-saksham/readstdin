@@ -1,7 +1,7 @@
 //! This module contains the configuration options for the application.
 //! # Examples:
 //! ```
-//! use cli_utils::config::Logging;
+//! use readstdin::config::Logging;
 //! let config = Logging::new();
 //! ```
 //! 
